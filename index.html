@@ -30,22 +30,31 @@
 
         .container {
             width: 90%;
-            max-width: 400px;
+            /* Diperlebar jadi 460px supaya tombolnya lebih panjang ke samping */
+            max-width: 460px;
             text-align: center;
             padding: 20px;
         }
 
-        .avatar {
-            width: 100px;
-            height: 100px;
-            background: linear-gradient(135deg, #38bdf8, #818cf8);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.5rem;
+        .avatar-container {
+            width: 110px;
+            height: 110px;
             margin: 0 auto 15px auto;
-            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .avatar-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #0f172a; 
         }
 
         h1 {
@@ -69,51 +78,58 @@
         .social-btn {
             display: flex;
             align-items: center;
+            /* Mengatur posisi spasi agar logo di kiri, teks persis di tengah */
+            justify-content: space-between;
             background-color: var(--card-bg);
             color: var(--text-color);
             border: 2px solid #334155;
-            padding: 14px 20px;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 15px 25px;
             border-radius: 30px;
             text-decoration: none;
             font-weight: bold;
-            font-size: 1rem;
+            font-size: 1.05rem;
             transition: all 0.2s ease;
             box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-            position: relative;
         }
 
-        /* Mengatur posisi ikon di sebelah kiri */
+        /* Ukuran ikon di sebelah kiri */
         .social-btn i {
-            font-size: 1.3rem;
-            position: absolute;
-            left: 22px;
+            font-size: 1.4rem;
         }
 
-        /* Mengatur teks agar pas di tengah tombol */
+        /* Teks di dalam tombol agar berada di tengah */
         .social-btn span {
-            width: 100%;
+            flex-grow: 1;
             text-align: center;
         }
 
-        /* Warna khas saat kursor diarahkan ke tombol */
+        /* Elemen penyeimbang di kanan agar teks benar-benar pas di tengah */
+        .social-btn .spacer {
+            width: 1.4rem;
+        }
+
+        /* Warna saat kursor diarahkan ke tombol */
         .social-btn:hover {
             border-color: var(--accent-color);
             transform: translateY(-2px);
             background-color: #334155;
         }
 
-        footer {
-            margin-top: 40px;
-            color: #64748b;
-            font-size: 0.8rem;
-        }
+        <footer>
+            &copy; 2026 ricky.af All rights reserved.
+        </footer>
     </style>
 </head>
 <body>
 
     <div class="container">
-        <!-- Foto Profil / Avatar -->
-        <div class="avatar">👨‍💻</div>
+        <!-- Foto Profil -->
+        <div class="avatar-container">
+            <img src="foto-profil-ricky.JPG" alt="Foto Profil Ricky" class="avatar-img">
+        </div> 
+
         <h1>ricky.af</h1>
         <p class="bio">FOLLOW ME ON SOCIAL MEDIA</p>
 
@@ -123,26 +139,36 @@
             <a href="https://www.instagram.com/ricky.af_?igsh=NG84b2s1djgzenJn&utm_source=qr" class="social-btn" target="_blank">
                 <i class="fa-brands fa-instagram" style="color: #e1306c;"></i>
                 <span>Instagram</span>
+                <div class="spacer"></div>
             </a>
 
             <!-- TikTok -->
             <a href="https://www.tiktok.com/@rickyy.af?_r=1&_t=ZS-98FEZruSEKt" class="social-btn" target="_blank">
                 <i class="fa-brands fa-tiktok" style="color: #ff0050;"></i>
                 <span>TikTok</span>
+                <div class="spacer"></div>
             </a>
 
             <!-- Facebook -->
             <a href="https://www.facebook.com/share/18SvkPASBa/?mibextid=wwXIfr" class="social-btn" target="_blank">
                 <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
                 <span>Facebook</span>
+                <div class="spacer"></div>
             </a>
 
-            <!__ -- YouTube -->
+            <!-- YouTube -->
             <a href="http://www.youtube.com/@rickyfarros1" class="social-btn" target="_blank">
                 <i class="fa-brands fa-youtube" style="color: #ff0000;"></i>
                 <span>YouTube</span>
+                <div class="spacer"></div>
             </a>
 
+            <!-- Shopee -->
+            <a href="https://shopee.co.id/rickyaf99" class="social-btn" target="_blank">
+                <i class="fa-solid fa-bag-shopping" style="color: #ee4d2d;"></i>
+                <span>Shopee</span>
+                <div class="spacer"></div>
+            </a>
         </div>
 
         <footer>
